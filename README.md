@@ -21,6 +21,20 @@
 > <br/>
 > Generated online with **[Prompt2App](https://prompt2app.dev)** — describe the app you want in one sentence and AI builds it.
 
+## 截图
+
+**录完在本机生成文字稿，点句子回听、直接改，一键把字幕写进视频**
+
+![文字稿与字幕](screenshots/transcript-light.png)
+
+**夜间外观**
+
+![夜间外观](screenshots/transcript-dark.png)
+
+**设置：快捷键、保存位置、录制增强都能改**
+
+<img src="screenshots/settings.png" width="640" alt="设置">
+
 ## 功能
 
 ### 录屏
