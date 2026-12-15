@@ -4,7 +4,7 @@
 
 <p align="center">免费开源的 macOS 菜单栏录屏、录音工具：录教程时能标注、放大、显示按键，录完在本机转文字、出字幕、导出 MP4 / MOV / GIF</p>
 
-<p align="center"><a href="https://github.com/prompt2app/100Recorder">GitHub</a> · <a href="https://gitee.com/prompt2app/100recorder">Gitee</a></p>
+<p align="center"><a href="https://prompt2app.dev/apps/100recorder/">官网下载</a> · <a href="https://github.com/prompt2app/100Recorder">GitHub</a> · <a href="https://gitee.com/prompt2app/100recorder">Gitee</a></p>
 
 ---
 
@@ -88,6 +88,13 @@
 快捷键都可以在「设置」里修改或清除。默认录屏保存在 `~/Movies/录屏`，录音保存在 `~/Music/录音`。
 
 完整使用说明见 [Recorder使用说明.md](Recorder使用说明.md)。
+
+## 下载
+
+- 官网：<https://prompt2app.dev/apps/100recorder/>（国内：<https://prompt2app.cn/apps/100recorder/>）
+- GitHub：[Releases](https://github.com/prompt2app/100Recorder/releases/latest)
+
+已做苹果公证，解压后把 100Recorder 拖进「应用程序」打开。
 
 ## 系统要求
 
