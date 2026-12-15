@@ -1,0 +1,7 @@
+.build/
+dist.noindex/
+dist-*.noindex/
+*.xcodeproj/xcuserdata
+.DS_Store
+.swiftpm/
+Recorder功能生成提示词.txt

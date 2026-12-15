@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleName</key><string>100Recorder</string>
+    <key>CFBundleDisplayName</key><string>100Recorder</string>
+    <key>CFBundleIdentifier</key><string>com.guojusoft.recorder</string>
+    <key>CFBundleExecutable</key><string>Recorder</string>
+    <key>CFBundleIconFile</key><string>AppIcon</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleShortVersionString</key><string>1.5</string>
+    <key>CFBundleVersion</key><string>7</string>
+    <key>CFBundleDevelopmentRegion</key><string>zh_CN</string>
+    <key>LSMinimumSystemVersion</key><string>15.0</string>
+    <key>LSUIElement</key><true/>
+    <key>LSApplicationCategoryType</key><string>public.app-category.productivity</string>
+    <key>NSHighResolutionCapable</key><true/>
+    <key>NSMicrophoneUsageDescription</key><string>用于录屏、录音及你主动开启的录前试音</string>
+    <key>NSCameraUsageDescription</key><string>录屏时显示摄像头小窗</string>
+    <key>NSSpeechRecognitionUsageDescription</key><string>在本机把录屏或录音里的语音转成文字，不会上传录制内容</string>
+    <key>NSAudioCaptureUsageDescription</key><string>用于录制或试听电脑播放的声音</string>
+</dict>
+</plist>
