@@ -93,6 +93,10 @@ cd 100Recorder
 
 技术栈：Swift 6 / SwiftUI + AppKit，ScreenCaptureKit 录屏，AVFoundation 录音和导出，Speech 框架本机语音识别，LAME 编码 MP3。
 
+## 许可证
+
+[AGPL-3.0](LICENSE)。MP3 编码用的 LAME 是 LGPL，动态链接并随包附带。
+
 ## 反馈
 
 使用中遇到问题或有建议，欢迎提 [Issue](https://github.com/prompt2app/100Recorder/issues)。
